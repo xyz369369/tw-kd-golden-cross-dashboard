@@ -1,25 +1,40 @@
 {
-  "generated_at": "2026-12-03T08:18:22.002283",
-  "data_date": "2026-12-03",
+  "generated_at": "2026-12-04T15:23:19.131903",
+  "data_date": "2026-12-04",
   "criteria": "股價<150, 收盤價>MA20, 成交量>量MA20, KD(9,3,3)黃金交叉",
-  "match_count": 1,
+  "match_count": 2,
   "new_matches_today": [
-    "4174"
+    "7839",
+    "8097"
   ],
   "matches": [
     {
-      "code": "4174",
-      "name": "浩鼎",
+      "code": "7839",
+      "name": "達人網",
       "market": "TPEx",
-      "date": "2026-12-03",
-      "close": 71.2,
-      "ma20_close": 63.46,
-      "volume": 2324186,
-      "ma20_volume": 1747469,
-      "K": 57.75,
-      "D": 48.38,
-      "prev_K": 43.53,
-      "prev_D": 43.69
+      "date": "2026-12-04",
+      "close": 41.2,
+      "ma20_close": 40.41,
+      "volume": 7004,
+      "ma20_volume": 5860,
+      "K": 53.64,
+      "D": 52.32,
+      "prev_K": 46.29,
+      "prev_D": 51.66
+    },
+    {
+      "code": "8097",
+      "name": "常珵",
+      "market": "TPEx",
+      "date": "2026-12-04",
+      "close": 49.2,
+      "ma20_close": 47.58,
+      "volume": 123561,
+      "ma20_volume": 66060,
+      "K": 40.33,
+      "D": 37.47,
+      "prev_K": 32.39,
+      "prev_D": 36.04
     }
   ]
 }
